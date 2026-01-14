@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>
+      Frontend Mentor | Newsletter sign-up form with success message
+    </title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-blue-800 flex justify-center items-center mt-36">
+    <div class="flex bg-white w-2/4 h-1/2 rounded-lg">
+      <div class="flex flex-col justify-center gap-4 m-6">
+        <h1 class="text-5xl font-sans">Stay updated!</h1>
+        <p class="opacity-50">
+          Join 60,000+ product managers receiving monthly updates on:
+        </p>
+        <div class="flex w-96 gap-2">
+          <img src="assets/images/icon-list.svg" alt="" />
+          <p>Product discovery and building what matters</p>
+        </div>
+        <div class="flex w-96 gap-2">
+          <img src="assets/images/icon-list.svg" alt="" />
+          <p>Measuring to ensure updates are a success</p>
+        </div>
+        <div class="flex w-96 gap-2">
+          <img src="assets/images/icon-list.svg" alt="" />
+          <p>And much more!</p>
+        </div>
+        <p class="text-xs"><b>Email address</b></p>
+        <input class="border rounded-md" type="text" />
+        <div class="relative">
+          <input type="checkbox" id="subscribe-toggle" class="hidden peer" />
+
+          <label
+            for="subscribe-toggle"
+            class="block bg-red-400 text-white text-center h-9 leading-9 rounded-lg cursor-pointer font-semibold hover:bg-red-500 transition"
+          >
+            Subscribe to monthly newsletter
+          </label>
+
+          <div
+            class="fixed inset-0 z-50 flex items-center justify-center bg-slate-800/80 opacity-0 pointer-events-none transition duration-500 peer-checked:opacity-100 peer-checked:pointer-events-auto"
+          >
+            <div
+              class="bg-white rounded-3xl p-8 w-[90%] max-w-md text-center shadow-xl scale-90 transition duration-500 peer-checked:scale-100"
+            >
+              <div class="flex justify-center mb-4">
+                <div
+                  class="w-12 h-12 rounded-full bg-red-400 flex items-center justify-center"
+                >
+                  <svg
+                    class="w-6 h-6 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+              </div>
+
+              <h2 class="text-2xl font-bold text-slate-800 mb-3">
+                Thanks for subscribing!
+              </h2>
+
+              <p class="text-slate-500 text-sm mb-6">
+                A confirmation email has been sent to
+                <span class="font-medium text-slate-700">
+                  ash@loremcompany.com </span
+                >. Please open it and click the button inside to confirm your
+                subscription.
+              </p>
+
+              <label
+                for="subscribe-toggle"
+                class="block bg-slate-800 text-white py-3 rounded-xl cursor-pointer hover:bg-slate-900 transition"
+              >
+                Dismiss message
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        class="size-2/3"
+        src="assets/images/illustration-sign-up-desktop.svg"
+        alt=""
+      />
+    </div>
+  </body>
+</html>
